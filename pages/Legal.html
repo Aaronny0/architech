@@ -1,0 +1,34 @@
+import React from 'react';
+import { Language } from '../types';
+
+export const Legal: React.FC<{lang: Language}> = () => {
+  return (
+    <div className="pt-24 min-h-screen bg-white pb-20">
+      <div className="max-w-3xl mx-auto px-4">
+        <h1 className="text-4xl font-heading font-bold text-primary mb-12 text-center border-b pb-4 border-secondary">Mentions Légales</h1>
+        
+        <div className="space-y-10 text-gray-700 text-justify">
+          <section>
+            <h2 className="text-xl font-bold text-dark mb-4 border-b border-gray-200 pb-2 inline-block">1. Éditeur du site</h2>
+            <p>Le présent site est édité par KEGBE Arsène, Architecte D.E. & Ingénieur, résidant à Cotonou, Bénin.</p>
+          </section>
+
+          <section>
+             <h2 className="text-xl font-bold text-dark mb-4 border-b border-gray-200 pb-2 inline-block">2. Hébergement</h2>
+             <p>Le site est hébergé par GitHub Pages (GitHub Inc.), 88 Colin P Kelly Jr St, San Francisco, CA 94107, United States.</p>
+          </section>
+
+          <section>
+             <h2 className="text-xl font-bold text-dark mb-4 border-b border-gray-200 pb-2 inline-block">3. Propriété Intellectuelle</h2>
+             <p>L'ensemble de ce site relève de la législation française et internationale sur le droit d'auteur et la propriété intellectuelle. Tous les droits de reproduction sont réservés, y compris pour les documents téléchargeables et les représentations iconographiques et photographiques.</p>
+          </section>
+
+           <section>
+             <h2 className="text-xl font-bold text-dark mb-4 border-b border-gray-200 pb-2 inline-block">4. Données Personnelles</h2>
+             <p>Les informations recueillies sur le formulaire de contact sont enregistrées dans un fichier informatisé par KEGBE Arsène pour la gestion de la clientèle. Elles sont conservées pendant 1 an et sont destinées uniquement à l'éditeur du site.</p>
+          </section>
+        </div>
+      </div>
+    </div>
+  );
+};
